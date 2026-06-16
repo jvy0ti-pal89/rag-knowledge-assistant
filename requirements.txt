@@ -1,0 +1,11 @@
+fastapi 
+uvicorn 
+streamlit 
+langchain
+langchain-core
+langchain-community 
+langchain-google-genai 
+langchain-chroma 
+python-dotenv
+pypdf
+requests

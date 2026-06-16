@@ -1,0 +1,10 @@
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Sensitive data
+.env
+
+# Large database files (re-generate these instead of tracking them)
+db_storage/

@@ -183,10 +183,6 @@ MIT License - feel free to use this project for personal or commercial purposes.
 
 Contributions are welcome! Feel free to submit issues and pull requests.
 
-## 📞 Support
-
-For issues and questions, please open an issue on GitHub.
-
 ---
 
-**Built with ❤️ using FastAPI, LangChain, ChromaDB, and Google Gemini**
+**Built with using FastAPI, LangChain, ChromaDB, and Google Gemini**
